@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iron Line</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- NAVBAR -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <img src="./images/logo.png" alt="Iron Line" class="h-14 w-auto" />
+                </div>
+
+
+                <!-- Nav Links -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="./aboutus.html" class="hover:text-blue-600">About Us</a>
+                    <a href="#" class="hover:text-blue-600">Our Businesses</a>
+                    <a href="#" class="hover:text-blue-600">Sustainability</a>
+                    <a href="#" class="hover:text-blue-600">News</a>
+                    <a href="#" class="hover:text-blue-600">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <a href="#" class="bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-800">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[550px]">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="./images/bg.jpg" alt="Oil Rig" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-blue-900/50"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative max-w-7xl mx-auto px-6 py-40 text-white">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                Powering Africa’s Future
+            </h1>
+            <p class="text-lg md:text-xl mb-6 max-w-xl">
+                Leading Energy & Infrastructure Solutions
+            </p>
+            <a href="#" class="inline-block bg-blue-700 hover:bg-blue-800 px-6 py-3 rounded-md font-medium">
+                Learn More
+            </a>
+        </div>
+    </section>
+
+
+    <!-- STATS SECTION -->
+    <section class="relative -mt-16 z-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-gray-50 border rounded-lg shadow-md grid grid-cols-1 md:grid-cols-3">
+
+                <!-- Stat 1 -->
+                <div class="px-8 py-6 flex my-8 items-start gap-6">
+
+                    <!-- Number -->
+                    <h3 class="text-4xl font-bold text-blue-800 whitespace-nowrap">
+                        40<span class="text-3xl align-top">+</span>
+                    </h3>
+
+                    <!-- Text -->
+                    <div>
+                        <p class="text-sm font-semibold">
+                            Years of Experience
+                        </p>
+                        <p class="text-sm text-gray-500 mt-1">
+                            Decades of Industry Expertise
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Divider -->
+                <div class="hidden md:block absolute left-1/3 top-6 bottom-6 w-px bg-gray-200"></div>
+
+                <!-- Stat 2 -->
+                <div class="px-8 py-6 flex my-8 items-start gap-6">
+
+                    <!-- Number -->
+                    <h3 class="text-4xl font-bold text-blue-800 whitespace-nowrap">
+                        5
+                    </h3>
+
+                    <!-- Text -->
+                    <div>
+                        <p class="text-sm font-semibold">
+                            Countries of Operation
+                        </p>
+                        <p class="text-sm text-gray-500 mt-1">
+                            Presence Across Africa
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Divider -->
+                <div class="hidden md:block absolute left-[63%] top-6 bottom-6 w-px bg-gray-200"></div>
+
+
+                <!-- Stat 3 -->
+                <div class="px-8 py-6 flex my-8 items-start gap-6">
+
+                    <!-- Number -->
+                    <h3 class="text-4xl font-bold text-blue-800 whitespace-nowrap">
+                        10<span class="text-3xl align-top">+</span>
+                    </h3>
+
+                    <!-- Text -->
+                    <div>
+                        <p class="text-sm font-semibold">
+                            Major Projects
+                        </p>
+                        <p class="text-sm text-gray-500 mt-1">
+                            Energy & Infrastructure Initiatives
+                        </p>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+
+                <!-- IMAGE -->
+                <div class="relative group">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789" alt="About Iron Line"
+                        class="w-full h-[420px] object-cover rounded-3xl shadow-lg
+                 transition-transform duration-500 group-hover:scale-[1.03]" />
+
+                    <!-- Floating Badge -->
+                    <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur
+                 px-5 py-3 rounded-xl shadow text-sm font-semibold text-[#173E73]">
+                        40+ Years of Experience
+                    </div>
+                </div>
+
+                <!-- CONTENT -->
+                <div class="max-w-xl">
+                    <span class="text-sm font-semibold uppercase tracking-wide text-blue-600">
+                        About Us
+                    </span>
+
+                    <h2 class="text-3xl font-semibold text-[#173E73] mt-3">
+                        Powering Sustainable Energy & Infrastructure Across Africa
+                    </h2>
+
+                    <p class="text-gray-600 mt-5 leading-relaxed">
+                        Iron Line International is a leading energy and infrastructure
+                        company committed to delivering innovative, sustainable, and
+                        high-impact solutions across Africa.
+                    </p>
+
+                    <p class="text-gray-600 mt-4 leading-relaxed">
+                        With decades of experience, we partner with governments, communities,
+                        and global organizations to build resilient energy systems that drive
+                        economic growth and long-term development.
+                    </p>
+
+                    <!-- STATS -->
+                    <div class="grid grid-cols-3 gap-6 mt-8">
+
+                        <div>
+                            <h4 class="text-2xl font-bold text-[#173E73]">5+</h4>
+                            <p class="text-sm text-gray-500">Countries</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-2xl font-bold text-[#173E73]">10+</h4>
+                            <p class="text-sm text-gray-500">Major Projects</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-2xl font-bold text-[#173E73]">40+</h4>
+                            <p class="text-sm text-gray-500">Years Experience</p>
+                        </div>
+
+                    </div>
+
+                    <!-- CTA -->
+                    <a href="#" class="inline-flex items-center gap-2 mt-10 bg-[#173E73]
+                 hover:bg-[#0f2d55] text-white px-6 py-3 rounded-lg
+                 text-sm font-medium transition">
+                        Learn More
+                        →
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Section Header -->
+            <div class="mb-10">
+                <h2 class="text-2xl font-bold text-blue-800">Our Businesses</h2>
+                <p class="text-sm text-gray-500 mt-1">
+                    Diverse Operations Across the Energy and Infrastructure Sectors
+                </p>
+            </div>
+
+            <!-- Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5" alt="Oil and Gas"
+                        class="h-40 w-full object-cover" />
+
+                    <div class="p-4 bg-blue-900 text-white">
+                        <h3 class="font-semibold">Oil & Gas</h3>
+                        <p class="text-xs text-blue-200 mt-1">
+                            Exploration & Production
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1590642916877-5f4c6fba64ab" alt="Power Generation"
+                        class="h-40 w-full object-cover" />
+
+                    <div class="p-4 bg-blue-900 text-white">
+                        <h3 class="font-semibold">Power Generation</h3>
+                        <p class="text-xs text-blue-200 mt-1">
+                            Renewable & Thermal Energy
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d" alt="Infrastructure"
+                        class="h-40 w-full object-cover" />
+
+                    <div class="p-4 bg-blue-900 text-white">
+                        <h3 class="font-semibold">Infrastructure</h3>
+                        <p class="text-xs text-blue-200 mt-1">
+                            Construction & Logistics
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276" alt="Renewable Energy"
+                        class="h-40 w-full object-cover" />
+
+                    <div class="p-4 bg-blue-900 text-white">
+                        <h3 class="font-semibold">Renewable Energy</h3>
+                        <p class="text-xs text-blue-200 mt-1">
+                            Solar & Wind Solutions
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="mt-10 text-center">
+                <a href="#"
+                    class="inline-block bg-blue-800 hover:bg-blue-900 text-white px-6 py-2 rounded-md text-sm font-medium">
+                    View All Services
+                </a>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="bg-gray-50 py-10">
+        <div class="max-w-7xl mx-auto px-6 shadow shadow-lg rounded">
+            <div class="grid grid-cols-1 p-4 flex justify-between md:grid-cols-2 items-center gap-8">
+
+                <!-- Left Content -->
+                <div class="max-w-md">
+                    <h3 class="text-3xl font-semibold text-blue-800 mb-1">
+                        Committed to Sustainability
+                    </h3>
+
+                    <p class="text-base text-gray-600 mb-4">
+                        Driving Positive Change for a Greener Tomorrow.
+                    </p>
+
+                    <p class="text-xs text-gray-500 leading-relaxed mb-4">
+                        We prioritize sustainable practices to ensure a better future for
+                        Africa and beyond.
+                    </p>
+
+                    <a href="#"
+                        class="inline-block bg-blue-800 hover:bg-blue-900 text-white px-4 py-1.5 rounded text-xs font-medium">
+                        Read More
+                    </a>
+                </div>
+
+                <!-- Right Image -->
+                <div class="flex justify-end">
+                    <img src="./images/sustainability.jpg" alt="Sustainability"
+                        class="w-[500px] h-[330px] object-cover rounded-md" />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#EEF4FF] py-20">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12">
+                <div>
+                    <h2 class="text-3xl font-semibold text-[#173E73]">
+                        Top Articles
+                    </h2>
+                    <p class="text-gray-600 mt-2 max-w-xl">
+                        Insights, updates, and thought leadership from Iron Line.
+                    </p>
+                </div>
+
+                <a href="#"
+                    class="mt-4 md:mt-0 inline-flex items-center gap-2 text-sm font-medium text-[#173E73] hover:underline">
+                    View all articles →
+                </a>
+            </div>
+
+            <!-- Articles Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Article Card -->
+                <article
+                    class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789"
+                            alt="Energy Infrastructure"
+                            class="h-52 w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+
+                    </div>
+
+                    <div class="p-6">
+                        <span class="text-xs uppercase tracking-wide text-blue-600 font-semibold">
+                            Infrastructure
+                        </span>
+
+                        <h3 class="mt-2 text-lg font-semibold text-gray-800 group-hover:text-[#173E73] transition">
+                            Building Resilient Energy Infrastructure in Africa
+                        </h3>
+
+                        <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                            Exploring how sustainable infrastructure is shaping Africa’s
+                            energy future.
+                        </p>
+
+                        <a href="#" class="inline-flex items-center gap-2 mt-4 text-sm font-medium text-[#173E73]">
+                            Read more →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article Card -->
+                <article
+                    class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276" alt="Renewable Energy"
+                            class="h-52 w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+
+                    </div>
+
+                    <div class="p-6">
+                        <span class="text-xs uppercase tracking-wide text-green-600 font-semibold">
+                            Renewable Energy
+                        </span>
+
+                        <h3 class="mt-2 text-lg font-semibold text-gray-800 group-hover:text-[#173E73] transition">
+                            The Role of Renewables in Africa’s Energy Transition
+                        </h3>
+
+                        <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                            How solar and wind projects are accelerating sustainable growth.
+                        </p>
+
+                        <a href="#" class="inline-flex items-center gap-2 mt-4 text-sm font-medium text-[#173E73]">
+                            Read more →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article Card -->
+                <article
+                    class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9d9f3a"
+                            alt="Offshore Operations"
+                            class="h-52 w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+
+                    </div>
+
+                    <div class="p-6">
+                        <span class="text-xs uppercase tracking-wide text-purple-600 font-semibold">
+                            Operations
+                        </span>
+
+                        <h3 class="mt-2 text-lg font-semibold text-gray-800 group-hover:text-[#173E73] transition">
+                            Scaling Offshore Operations Safely and Efficiently
+                        </h3>
+
+                        <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                            Best practices for managing large-scale offshore projects.
+                        </p>
+
+                        <a href="#" class="inline-flex items-center gap-2 mt-4 text-sm font-medium text-[#173E73]">
+                            Read more →
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bg-gray-50 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Section Title -->
+            <div class="mb-8">
+                <h2 class="text-lg font-semibold text-blue-800">
+                    Latest News & Updates
+                </h2>
+            </div>
+
+            <!-- News Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" alt="Solar Farm"
+                        class="w-full h-44 object-cover" />
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-800 mb-1">
+                            New Solar Farm Project Launched
+                        </h3>
+                        <p class="text-xs text-gray-500">
+                            Feb 13, 2022
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" alt="Solar Power Plant"
+                        class="h-64 w-full object-cover rounded-2xl" />
+
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-800 mb-1">
+                            Expansion of Offshore Operations
+                        </h3>
+                        <p class="text-xs text-gray-500">
+                            Jan 28, 2022
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1590650516494-0c8e4a4dd67e" alt="Community Development"
+                        class="w-full h-44 object-cover" />
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-800 mb-1">
+                            Community Development Initiatives
+                        </h3>
+                        <p class="text-xs text-gray-500">
+                            Dec 10, 2021
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="mt-8 text-center">
+                <a href="#"
+                    class="inline-flex items-center gap-2 bg-blue-800 hover:bg-blue-900 text-white px-5 py-2 rounded text-xs font-medium">
+                    View All News
+                    <span class="text-sm">›</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-[#173E73] text-white pt-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- TOP GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16">
+
+                <!-- COMPANY INFO -->
+                <div class="space-y-5">
+                    <img src="./images/logo.png" alt="Iron Line" class="h-12" />
+
+                    <p class="text-sm text-white/80 leading-relaxed">
+                        Iron Line International delivers innovative energy and
+                        infrastructure solutions across Africa.
+                    </p>
+
+                    <div class="text-sm space-y-2">
+                        <p>📍 46 Ilupeju Industrial Ave, Ilupeju, Lagos</p>
+                        <p>📞 +234 (1) 700 1260</p>
+                        <p>✉️ info@shorelinegroup.com</p>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div>
+                    <h4 class="font-semibold mb-5">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-white/80">
+                        <li><a href="#" class="hover:underline">About Us</a></li>
+                        <li><a href="#" class="hover:underline">Our Services</a></li>
+                        <li><a href="#" class="hover:underline">Our Operations</a></li>
+                        <li><a href="#" class="hover:underline">Blog</a></li>
+                        <li><a href="#" class="hover:underline">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- PARTNERS -->
+                <div>
+                    <h4 class="font-semibold mb-5">Who we work with</h4>
+                    <ul class="space-y-3 text-sm text-white/80">
+                        <li>Shoreline Natural Resources</li>
+                        <li>Nigerian Ropes</li>
+                        <li>Costain WA</li>
+                        <li>QITC</li>
+                        <li>DBN</li>
+                        <li>Mota Engil</li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div>
+                    <h4 class="font-semibold mb-5">Contact Us</h4>
+
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Your Name"
+                            class="w-full px-4 py-2 rounded-md text-sm text-gray-800 focus:outline-none" />
+
+                        <input type="email" placeholder="Email Address"
+                            class="w-full px-4 py-2 rounded-md text-sm text-gray-800 focus:outline-none" />
+
+                        <textarea rows="3" placeholder="Your Message"
+                            class="w-full px-4 py-2 rounded-md text-sm text-gray-800 focus:outline-none resize-none"></textarea>
+
+                        <button type="submit"
+                            class="w-1/2 bg-white text-[#173E73] py-2 rounded-md text-sm font-semibold hover:bg-gray-100 transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- DIVIDER -->
+            <div class="border-t border-white/30"></div>
+
+            <!-- BOTTOM BAR -->
+            <div class="flex flex-col md:flex-row justify-between items-center py-6 text-sm text-white/70 gap-4">
+
+                <p>
+                    © 2026 Iron Line International. All rights reserved.
+                </p>
+
+                <div class="flex gap-6">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                    <a href="#" class="hover:underline">Terms of Use</a>
+                    <a href="#" class="hover:underline">Site Map</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+</body>
+
+</html>
